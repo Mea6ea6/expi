@@ -57,5 +57,5 @@ npx serve .
 # alternative: python3 -m http.server 8000
 ```
 
-## License / Notes
+## Notes
 Educational project. Brand names and logos belong to their owners.
