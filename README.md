@@ -59,3 +59,6 @@ npx serve .
 
 ## Notes
 Educational project. Brand names and logos belong to their owners.
+
+## License
+MIT, see [LICENSE](LICENSE).
